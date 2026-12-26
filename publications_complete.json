@@ -96,7 +96,11 @@
       "venue": "International Journal of Computer Vision (IJCV), 2023",
       "award": "",
       "selected": 1,
-      "links": {}
+      "links": {
+        "paper": "https://link.springer.com/article/10.1007/s11263-023-01809-7",
+        "supplementary": "https://static-content.springer.com/esm/art%3A10.1007%2Fs11263-023-01809-7/MediaObjects/11263_2023_1809_MOESM1_ESM.pdf",
+        "errata": "IJCV_2023_Errata.pdf"
+      }
     },
     {
       "title": "Structural Contrastive Pretraining for Cross-Lingual Comprehension",

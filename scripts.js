@@ -90,6 +90,9 @@ function renderPublications(selectedOnly) {
     // links
     if (publication.links) {
       let linksArr = [];
+      if (publication.links.paper) linksArr.push(`<a href='${publication.links.paper}' target='_blank' rel='noopener'>[Paper]</a>`);
+      if (publication.links.supplementary) linksArr.push(`<a href='${publication.links.supplementary}' target='_blank' rel='noopener'>[supplementary]</a>`);
+      if (publication.links.errata) linksArr.push(`<a href='${publication.links.errata}' target='_blank' rel='noopener'><b>[Errata]</b></a>`);
       if (publication.links.pdf) linksArr.push(`<a href='${publication.links.pdf}' target='_blank'>[PDF]</a>`);
       if (publication.links.code) linksArr.push(`<a href='${publication.links.code}' target='_blank'>[Code]</a>`);
       if (publication.links.project) linksArr.push(`<a href='${publication.links.project}' target='_blank'>[Project Page]</a>`);
